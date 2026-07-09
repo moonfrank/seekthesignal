@@ -1,0 +1,17 @@
+{
+    "KPlugin": {
+        "Id": "org.kde.plasma.wallpaper.seekthesignal",
+        "Name": "Seek the Signal",
+        "Description": "A Plasma wallpaper based in the Warframe 1999 Entrati page.",
+        "Icon": "preferences-desktop-wallpaper",
+        "Version": "1.0.0",
+        "License": "GPL-3.0-or-later",
+        "Authors": [
+            {
+                "Name": "MoonfranK"
+            }
+        ]
+    },
+    "KPackageStructure": "Plasma/Wallpaper",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
